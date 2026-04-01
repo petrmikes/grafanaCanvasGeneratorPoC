@@ -1,0 +1,618 @@
+{
+  "annotations": {
+    "list": [
+      {
+        "builtIn": 1,
+        "datasource": {
+          "type": "grafana",
+          "uid": "-- Grafana --"
+        },
+        "enable": true,
+        "hide": true,
+        "iconColor": "rgba(0, 211, 255, 1)",
+        "name": "Annotations & Alerts",
+        "type": "dashboard"
+      }
+    ]
+  },
+  "editable": true,
+  "fiscalYearStartMonth": 0,
+  "graphTooltip": 0,
+  "links": [],
+  "liveNow": false,
+  "panels": [
+    {
+      "id": 1,
+      "type": "canvas",
+      "title": "lab-canvas-20260401-085041",
+      "gridPos": {
+        "h": 18,
+        "w": 24,
+        "x": 0,
+        "y": 0
+      },
+      "datasource": {
+        "type": "grafana",
+        "uid": "-- Grafana --"
+      },
+      "targets": [],
+      "fieldConfig": {
+        "defaults": {
+          "mappings": [],
+          "thresholds": {
+            "mode": "absolute",
+            "steps": [
+              {
+                "value": null,
+                "color": "green"
+              },
+              {
+                "value": 80,
+                "color": "red"
+              }
+            ]
+          },
+          "color": {
+            "mode": "thresholds"
+          }
+        },
+        "overrides": []
+      },
+      "options": {
+        "inlineEditing": true,
+        "showAdvancedTypes": true,
+        "root": {
+          "type": "frame",
+          "name": "Root",
+          "background": {
+            "color": {
+              "fixed": "transparent"
+            }
+          },
+          "border": {
+            "color": {
+              "fixed": "transparent"
+            }
+          },
+          "elements": [
+            {
+              "type": "rectangle",
+              "name": "A",
+              "placement": {
+                "top": 120,
+                "left": 140,
+                "width": 140,
+                "height": 64
+              },
+              "constraint": {
+                "horizontal": "left",
+                "vertical": "top"
+              },
+              "background": {
+                "color": {
+                  "fixed": "super-light-blue"
+                }
+              },
+              "border": {
+                "width": 2,
+                "color": {
+                  "fixed": "blue"
+                }
+              },
+              "config": {
+                "align": "center",
+                "valign": "middle",
+                "color": {
+                  "fixed": "#000000"
+                },
+                "text": {
+                  "fixed": "A"
+                },
+                "size": 20
+              },
+              "connections": [
+                {
+                  "path": "straight",
+                  "color": {
+                    "fixed": "blue"
+                  },
+                  "size": {
+                    "fixed": 2,
+                    "min": 1,
+                    "max": 10
+                  },
+                  "source": {
+                    "x": 1,
+                    "y": 0
+                  },
+                  "target": {
+                    "x": -1,
+                    "y": 0
+                  },
+                  "targetName": "B"
+                },
+                {
+                  "path": "straight",
+                  "color": {
+                    "fixed": "blue"
+                  },
+                  "size": {
+                    "fixed": 2,
+                    "min": 1,
+                    "max": 10
+                  },
+                  "source": {
+                    "x": 1,
+                    "y": 0
+                  },
+                  "target": {
+                    "x": -1,
+                    "y": 0
+                  },
+                  "targetName": "C"
+                }
+              ]
+            },
+            {
+              "type": "rectangle",
+              "name": "B",
+              "placement": {
+                "top": 120,
+                "left": 400,
+                "width": 140,
+                "height": 64
+              },
+              "constraint": {
+                "horizontal": "left",
+                "vertical": "top"
+              },
+              "background": {
+                "color": {
+                  "fixed": "super-light-blue"
+                }
+              },
+              "border": {
+                "width": 2,
+                "color": {
+                  "fixed": "blue"
+                }
+              },
+              "config": {
+                "align": "center",
+                "valign": "middle",
+                "color": {
+                  "fixed": "#000000"
+                },
+                "text": {
+                  "fixed": "B"
+                },
+                "size": 20
+              },
+              "connections": [
+                {
+                  "path": "straight",
+                  "color": {
+                    "fixed": "blue"
+                  },
+                  "size": {
+                    "fixed": 2,
+                    "min": 1,
+                    "max": 10
+                  },
+                  "source": {
+                    "x": 1,
+                    "y": 0
+                  },
+                  "target": {
+                    "x": -1,
+                    "y": 0
+                  },
+                  "targetName": "C"
+                }
+              ]
+            },
+            {
+              "type": "rectangle",
+              "name": "C",
+              "placement": {
+                "top": 120,
+                "left": 660,
+                "width": 140,
+                "height": 64
+              },
+              "constraint": {
+                "horizontal": "left",
+                "vertical": "top"
+              },
+              "background": {
+                "color": {
+                  "fixed": "super-light-blue"
+                }
+              },
+              "border": {
+                "width": 2,
+                "color": {
+                  "fixed": "blue"
+                }
+              },
+              "config": {
+                "align": "center",
+                "valign": "middle",
+                "color": {
+                  "fixed": "#000000"
+                },
+                "text": {
+                  "fixed": "C"
+                },
+                "size": 20
+              },
+              "connections": []
+            },
+            {
+              "type": "rectangle",
+              "name": "D",
+              "placement": {
+                "top": 300,
+                "left": 140,
+                "width": 140,
+                "height": 64
+              },
+              "constraint": {
+                "horizontal": "left",
+                "vertical": "top"
+              },
+              "background": {
+                "color": {
+                  "fixed": "super-light-blue"
+                }
+              },
+              "border": {
+                "width": 2,
+                "color": {
+                  "fixed": "blue"
+                }
+              },
+              "config": {
+                "align": "center",
+                "valign": "middle",
+                "color": {
+                  "fixed": "#000000"
+                },
+                "text": {
+                  "fixed": "D"
+                },
+                "size": 20
+              },
+              "connections": [
+                {
+                  "path": "straight",
+                  "color": {
+                    "fixed": "blue"
+                  },
+                  "size": {
+                    "fixed": 2,
+                    "min": 1,
+                    "max": 10
+                  },
+                  "source": {
+                    "x": 1,
+                    "y": 0
+                  },
+                  "target": {
+                    "x": -1,
+                    "y": 0
+                  },
+                  "targetName": "E"
+                },
+                {
+                  "path": "straight",
+                  "color": {
+                    "fixed": "blue"
+                  },
+                  "size": {
+                    "fixed": 2,
+                    "min": 1,
+                    "max": 10
+                  },
+                  "source": {
+                    "x": 0,
+                    "y": 1
+                  },
+                  "target": {
+                    "x": 0,
+                    "y": -1
+                  },
+                  "targetName": "G"
+                }
+              ]
+            },
+            {
+              "type": "rectangle",
+              "name": "E",
+              "placement": {
+                "top": 300,
+                "left": 400,
+                "width": 140,
+                "height": 64
+              },
+              "constraint": {
+                "horizontal": "left",
+                "vertical": "top"
+              },
+              "background": {
+                "color": {
+                  "fixed": "super-light-blue"
+                }
+              },
+              "border": {
+                "width": 2,
+                "color": {
+                  "fixed": "blue"
+                }
+              },
+              "config": {
+                "align": "center",
+                "valign": "middle",
+                "color": {
+                  "fixed": "#000000"
+                },
+                "text": {
+                  "fixed": "E"
+                },
+                "size": 20
+              },
+              "connections": []
+            },
+            {
+              "type": "rectangle",
+              "name": "F",
+              "placement": {
+                "top": 300,
+                "left": 660,
+                "width": 140,
+                "height": 64
+              },
+              "constraint": {
+                "horizontal": "left",
+                "vertical": "top"
+              },
+              "background": {
+                "color": {
+                  "fixed": "super-light-blue"
+                }
+              },
+              "border": {
+                "width": 2,
+                "color": {
+                  "fixed": "blue"
+                }
+              },
+              "config": {
+                "align": "center",
+                "valign": "middle",
+                "color": {
+                  "fixed": "#000000"
+                },
+                "text": {
+                  "fixed": "F"
+                },
+                "size": 20
+              },
+              "connections": [
+                {
+                  "path": "straight",
+                  "color": {
+                    "fixed": "blue"
+                  },
+                  "size": {
+                    "fixed": 2,
+                    "min": 1,
+                    "max": 10
+                  },
+                  "source": {
+                    "x": -1,
+                    "y": 0
+                  },
+                  "target": {
+                    "x": 1,
+                    "y": 0
+                  },
+                  "targetName": "H"
+                }
+              ]
+            },
+            {
+              "type": "rectangle",
+              "name": "G",
+              "placement": {
+                "top": 480,
+                "left": 140,
+                "width": 140,
+                "height": 64
+              },
+              "constraint": {
+                "horizontal": "left",
+                "vertical": "top"
+              },
+              "background": {
+                "color": {
+                  "fixed": "super-light-blue"
+                }
+              },
+              "border": {
+                "width": 2,
+                "color": {
+                  "fixed": "blue"
+                }
+              },
+              "config": {
+                "align": "center",
+                "valign": "middle",
+                "color": {
+                  "fixed": "#000000"
+                },
+                "text": {
+                  "fixed": "G"
+                },
+                "size": 20
+              },
+              "connections": []
+            },
+            {
+              "type": "rectangle",
+              "name": "H",
+              "placement": {
+                "top": 480,
+                "left": 400,
+                "width": 140,
+                "height": 64
+              },
+              "constraint": {
+                "horizontal": "left",
+                "vertical": "top"
+              },
+              "background": {
+                "color": {
+                  "fixed": "super-light-blue"
+                }
+              },
+              "border": {
+                "width": 2,
+                "color": {
+                  "fixed": "blue"
+                }
+              },
+              "config": {
+                "align": "center",
+                "valign": "middle",
+                "color": {
+                  "fixed": "#000000"
+                },
+                "text": {
+                  "fixed": "H"
+                },
+                "size": 20
+              },
+              "connections": [
+                {
+                  "path": "straight",
+                  "color": {
+                    "fixed": "blue"
+                  },
+                  "size": {
+                    "fixed": 2,
+                    "min": 1,
+                    "max": 10
+                  },
+                  "source": {
+                    "x": 0,
+                    "y": -1
+                  },
+                  "target": {
+                    "x": 0,
+                    "y": 1
+                  },
+                  "targetName": "A"
+                }
+              ]
+            },
+            {
+              "type": "rectangle",
+              "name": "MIKY",
+              "placement": {
+                "top": 480,
+                "left": 660,
+                "width": 140,
+                "height": 64
+              },
+              "constraint": {
+                "horizontal": "left",
+                "vertical": "top"
+              },
+              "background": {
+                "color": {
+                  "fixed": "super-light-blue"
+                }
+              },
+              "border": {
+                "width": 2,
+                "color": {
+                  "fixed": "blue"
+                }
+              },
+              "config": {
+                "align": "center",
+                "valign": "middle",
+                "color": {
+                  "fixed": "#000000"
+                },
+                "text": {
+                  "fixed": "MIKY"
+                },
+                "size": 20
+              },
+              "connections": [
+                {
+                  "path": "straight",
+                  "color": {
+                    "fixed": "blue"
+                  },
+                  "size": {
+                    "fixed": 2,
+                    "min": 1,
+                    "max": 10
+                  },
+                  "source": {
+                    "x": -1,
+                    "y": 0
+                  },
+                  "target": {
+                    "x": 1,
+                    "y": 0
+                  },
+                  "targetName": "A"
+                },
+                {
+                  "path": "straight",
+                  "color": {
+                    "fixed": "blue"
+                  },
+                  "size": {
+                    "fixed": 2,
+                    "min": 1,
+                    "max": 10
+                  },
+                  "source": {
+                    "x": 0,
+                    "y": -1
+                  },
+                  "target": {
+                    "x": 0,
+                    "y": 1
+                  },
+                  "targetName": "C"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "refresh": "",
+  "schemaVersion": 38,
+  "style": "dark",
+  "tags": [],
+  "templating": {
+    "list": []
+  },
+  "time": {
+    "from": "now-6h",
+    "to": "now"
+  },
+  "timepicker": {},
+  "timezone": "",
+  "title": "lab-canvas-20260401-085041",
+  "version": 0,
+  "weekStart": ""
+}
